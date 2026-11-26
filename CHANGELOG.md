@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.9.0](https://github.com/BlackGlory/wait-for/compare/v0.8.5...v0.9.0) (2026-11-26)
+
+
+### ⚠ BREAKING CHANGES
+
+* `@blackglory/structures` and `rxjs` now become peer dependencies.
+
+* upgrade dependencies ([210e010](https://github.com/BlackGlory/wait-for/commit/210e010047e2fcde3a825f9f6d9ec4a3ec2279d6))
+
 ### [0.8.5](https://github.com/BlackGlory/wait-for/compare/v0.8.4...v0.8.5) (2026-02-20)
 
 
