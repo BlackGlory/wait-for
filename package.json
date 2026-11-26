@@ -25,7 +25,7 @@
     "test": "vitest --run",
     "prepublishOnly": "run-s clean build",
     "clean": "rimraf lib",
-    "build": "tsc --project tsconfig.build.json",
+    "build": "tsc --project tsconfig.build.json && tsc-alias --project tsconfig.build.json",
     "release": "standard-version"
   },
   "husky": {
