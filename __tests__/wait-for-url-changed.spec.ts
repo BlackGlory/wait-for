@@ -1,3 +1,4 @@
+import { describe, it, expect } from 'vitest'
 import { waitForUrlChanged } from '@src/wait-for-url-changed.js'
 
 describe('waitForUrlChanged(): Promise<void>', () => {

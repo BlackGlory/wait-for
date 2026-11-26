@@ -1,3 +1,4 @@
+import { describe, it, expect } from 'vitest'
 import { waitForAllElementsMatchingSelectorDetached } from '@src/wait-for-all-elements-matching-selector-detached.js'
 
 describe(`

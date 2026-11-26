@@ -1,3 +1,4 @@
+import { test, expect, vi } from 'vitest'
 import { waitForIdleCallback } from '@src/wait-for-idle-callback.js'
 
 // JSDOM does not polyfill `requestIdleCallback`

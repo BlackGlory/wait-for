@@ -1,3 +1,4 @@
+import { describe, it, expect } from 'vitest'
 import { waitForAttached } from '@src/wait-for-attached.js'
 
 describe('waitForAttached(nodes: Node[]): Promise<void>', () => {

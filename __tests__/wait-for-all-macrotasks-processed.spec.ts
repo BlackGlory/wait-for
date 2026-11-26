@@ -1,3 +1,4 @@
+import { describe, test, expect } from 'vitest'
 import { waitForAllMacrotasksProcessed } from '@src/wait-for-all-macrotasks-processed.js'
 
 describe('waitForAllMacrotasksProcessed', () => {

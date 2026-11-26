@@ -1,3 +1,4 @@
+import { describe, it, expect } from 'vitest'
 import { waitForDOMChanged } from '@src/wait-for-dom-changed.js'
 
 describe('waitForDOMChanged(): Promise<void>', () => {

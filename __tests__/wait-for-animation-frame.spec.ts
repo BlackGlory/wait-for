@@ -1,3 +1,4 @@
+import { test, expect, vi } from 'vitest'
 import { waitForAnimationFrame } from '@src/wait-for-animation-frame.js'
 
 test('waitForAnimationFrame', async () => {

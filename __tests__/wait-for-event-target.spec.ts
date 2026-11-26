@@ -1,3 +1,4 @@
+import { describe, it, test, expect, vi } from 'vitest'
 import { waitForEventTarget } from '@src/wait-for-event-target.js'
 import { AbortController } from 'extra-abort'
 import { getErrorPromise } from 'return-style'

@@ -1,3 +1,4 @@
+import { describe, test, expect, vi } from 'vitest'
 import { waitForTimeout } from '@src/wait-for-timeout.js'
 import { AbortController, AbortError } from 'extra-abort'
 import { StatefulPromise, StatefulPromiseState } from 'extra-promise'

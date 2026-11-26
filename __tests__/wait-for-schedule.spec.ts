@@ -1,3 +1,4 @@
+import { describe, test, expect, vi } from 'vitest'
 import { waitForSchedule } from '@src/wait-for-schedule.js'
 import { AbortController, AbortError } from 'extra-abort'
 import { StatefulPromise, StatefulPromiseState } from 'extra-promise'

@@ -1,3 +1,4 @@
+import { describe, it, expect, vi } from 'vitest'
 import { waitForInteractiveOrComplete } from '@src/wait-for-interactive-or-complete.js'
 
 describe('waitForInteractiveOrComplete(): Promise<void>', () => {

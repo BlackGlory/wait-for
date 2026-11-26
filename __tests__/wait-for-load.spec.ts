@@ -1,3 +1,4 @@
+import { describe, it, expect, vi } from 'vitest'
 import { waitForLoad } from '@src/wait-for-load.js'
 
 describe('waitForLoad(): Promise<void>', () => {

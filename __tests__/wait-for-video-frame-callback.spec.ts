@@ -1,3 +1,4 @@
+import { test, expect, vi } from 'vitest'
 import { waitForVideoFrameCallback } from '@src/wait-for-video-frame-callback.js'
 
 test('waitForVideoFrameCallback', async () => {

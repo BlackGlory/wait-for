@@ -1,3 +1,4 @@
+import { describe, it, expect, vi } from 'vitest'
 import { waitForFunction } from '@src/wait-for-function.js'
 
 const TIME_ERROR = 1

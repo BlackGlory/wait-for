@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest'
 import { waitForStateChanged } from '@src/wait-for-state-changed.js'
 
 describe('waitForStateChanged(): Promise<void>', () => {

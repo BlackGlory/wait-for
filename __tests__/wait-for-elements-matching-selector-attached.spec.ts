@@ -1,3 +1,4 @@
+import { describe, it, expect } from 'vitest'
 import { waitForElementsMatchingSelectorAttached } from '@src/wait-for-elements-matching-selector-attached.js'
 
 describe(`

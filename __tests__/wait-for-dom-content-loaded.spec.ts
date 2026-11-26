@@ -1,3 +1,4 @@
+import { describe, it, expect, vi } from 'vitest'
 import { waitForDOMContentLoaded } from '@src/wait-for-dom-content-loaded.js'
 
 describe('waitForDOMContentLoaded(): Promise<void>', () => {
