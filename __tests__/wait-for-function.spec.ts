@@ -1,8 +1,6 @@
 import { describe, it, expect, vi } from 'vitest'
 import { waitForFunction } from '@src/wait-for-function.js'
 
-const TIME_ERROR = 1
-
 describe('waitForFunction<T>(fn: () => boolean | PromiseLike<boolean>, interval?: number): Promise<T>', () => {
   describe('fn returns a falsy value', () => {
     it('loop until fn returning a truthy value', async () => {
@@ -17,7 +15,7 @@ describe('waitForFunction<T>(fn: () => boolean | PromiseLike<boolean>, interval?
 
       expect(fn).toBeCalledTimes(2)
       expect(result).toBe(64)
-      expect(elapsed).toBeGreaterThanOrEqual(1000 - TIME_ERROR)
+      expect(elapsed).toBeGreaterThanOrEqual(1000)
     })
   })
 
@@ -32,7 +30,7 @@ describe('waitForFunction<T>(fn: () => boolean | PromiseLike<boolean>, interval?
 
       expect(fn).toBeCalledTimes(1)
       expect(result).toBe(value)
-      expect(elapsed).toBeLessThan(1000 + TIME_ERROR)
+      expect(elapsed).toBeLessThan(1000)
     })
   })
 })
